@@ -61,6 +61,22 @@ document.addEventListener("DOMContentLoaded", function () {
   ======================= */
   reframe(".post__content iframe:not(.reframe-off), .page__content iframe:not(.reframe-off)");
 
+  // Keep three excerpt lines for one-line titles and two for wrapped titles.
+  function updateBlogCardTitle(title) {
+    if (!title.getClientRects().length) return;
+    var lineHeight = parseFloat(getComputedStyle(title).lineHeight);
+    title.closest(".c-blog-card").classList.toggle("c-blog-card--short-title",
+      title.offsetHeight < lineHeight * 1.5);
+  }
+  var blogCardTitles = document.querySelectorAll(".c-blog-card__title");
+  if (window.ResizeObserver) {
+    var blogTitleObserver = new ResizeObserver(function (entries) {
+      entries.forEach(function (entry) { updateBlogCardTitle(entry.target); });
+    });
+    blogCardTitles.forEach(function (title) { blogTitleObserver.observe(title); });
+  }
+  blogCardTitles.forEach(updateBlogCardTitle);
+
   // Both archives progressively reveal the same DOM; filters reset the visible batch.
   var collections = new Map();
   document.querySelectorAll("[data-collection-list]").forEach(function (list) {
