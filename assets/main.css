@@ -2490,6 +2490,31 @@
     font-weight: 600;
     color: #ffffff;
   }
+  .footer .footer__legal,
+  .footer .footer__beian {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    line-height: 1.5;
+  }
+  .footer .footer__legal {
+    gap: 8px 20px;
+    margin-top: 28px;
+  }
+  .footer .footer__beian {
+    gap: 8px 20px;
+  }
+  .footer .footer__beian a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: rgba(255, 255, 255, 0.7);
+  }
+  .footer .footer__beian img {
+    flex-shrink: 0;
+  }
 }
 @media only screen and (max-width: 1024px) {
   .footer {
@@ -2510,8 +2535,8 @@
 }
 @media all, bookshop {
   .copyright {
-    margin-top: 20px;
-    font-size: 16px;
+    margin: 0;
+    font-size: inherit;
     line-height: 1.5;
     text-align: center;
     color: rgba(255, 255, 255, 0.7);
@@ -2521,12 +2546,7 @@
   }
   .copyright a {
     font-weight: 500;
-    color: #ffffff;
-  }
-}
-@media only screen and (max-width: 576px) {
-  .copyright {
-    font-size: 13px;
+    color: inherit;
   }
 }
 @media all, bookshop {

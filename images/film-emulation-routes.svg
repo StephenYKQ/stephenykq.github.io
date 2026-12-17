@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="700" viewBox="0 0 1400 700" role="img" aria-labelledby="title desc">
+  <title id="title">Three routes to film emulation</title>
+  <desc id="desc">Matched camera tests, measured image models, and physical film-out routes compared as distinct workflows.</desc>
+  <rect width="1400" height="700" rx="24" fill="#17191e"/>
+  <text x="70" y="78" fill="#f2ecdf" font-family="Arial, sans-serif" font-size="32" font-weight="700">三条实现路线：拟合、建模、实际过片</text>
+  <text x="70" y="116" fill="#aeb4ba" font-family="Arial, sans-serif" font-size="18">它们解决的问题不同，测试条件、跨设备能力与制作成本也不同。</text>
+  <g font-family="Arial, sans-serif">
+    <g transform="translate(65 159)">
+      <rect width="1270" height="142" rx="16" fill="#22262d"/>
+      <circle cx="47" cy="43" r="19" fill="#e78964"/><text x="47" y="50" fill="#17191e" text-anchor="middle" font-size="18" font-weight="700">A</text>
+      <text x="82" y="49" fill="#f2ecdf" font-size="23" font-weight="700">同场景／色卡测试与 LUT</text>
+      <rect x="420" y="25" width="205" height="82" rx="10" fill="#342d2c" stroke="#cb8266" stroke-width="2"/>
+      <text x="522" y="59" fill="#f2ecdf" text-anchor="middle" font-size="17">相机 + 灯光 + 场景</text><text x="522" y="84" fill="#c6a99e" text-anchor="middle" font-size="14">与胶片配对拍摄</text>
+      <path d="M638 66h75" stroke="#79828b" stroke-width="3"/><path d="m706 59 10 7-10 7" fill="none" stroke="#79828b" stroke-width="3"/>
+      <rect x="728" y="25" width="205" height="82" rx="10" fill="#34302a" stroke="#d1b575" stroke-width="2"/>
+      <text x="830" y="59" fill="#f2ecdf" text-anchor="middle" font-size="17">建立匹配</text><text x="830" y="84" fill="#d2c49f" text-anchor="middle" font-size="14">在已测条件下验证</text>
+      <text x="968" y="55" fill="#dda989" font-size="15">快，便于定制</text><text x="968" y="82" fill="#aeb4ba" font-size="14">条件改变要补测</text>
+    </g>
+    <g transform="translate(65 322)">
+      <rect width="1270" height="142" rx="16" fill="#22262d"/>
+      <circle cx="47" cy="43" r="19" fill="#e5be6d"/><text x="47" y="50" fill="#17191e" text-anchor="middle" font-size="18" font-weight="700">B</text>
+      <text x="82" y="49" fill="#f2ecdf" font-size="23" font-weight="700">测量数据与成像模型</text>
+      <rect x="420" y="25" width="205" height="82" rx="10" fill="#342d2c" stroke="#cb8266" stroke-width="2"/>
+      <text x="522" y="59" fill="#f2ecdf" text-anchor="middle" font-size="17">胶片 / 扫描数据</text><text x="522" y="84" fill="#c6a99e" text-anchor="middle" font-size="14">曲线、响应、染料等</text>
+      <path d="M638 66h75" stroke="#79828b" stroke-width="3"/><path d="m706 59 10 7-10 7" fill="none" stroke="#79828b" stroke-width="3"/>
+      <rect x="728" y="25" width="205" height="82" rx="10" fill="#283436" stroke="#70bdb5" stroke-width="2"/>
+      <text x="830" y="59" fill="#f2ecdf" text-anchor="middle" font-size="17">可解释的模型</text><text x="830" y="84" fill="#9ecac3" text-anchor="middle" font-size="14">按环节调参 / 输出</text>
+      <text x="968" y="55" fill="#95cfc6" font-size="15">可跨条件复用</text><text x="968" y="82" fill="#aeb4ba" font-size="14">受数据与假设限制</text>
+    </g>
+    <g transform="translate(65 485)">
+      <rect width="1270" height="142" rx="16" fill="#22262d"/>
+      <circle cx="47" cy="43" r="19" fill="#75c3b7"/><text x="47" y="50" fill="#17191e" text-anchor="middle" font-size="18" font-weight="700">C</text>
+      <text x="82" y="49" fill="#f2ecdf" font-size="23" font-weight="700">数字素材过片、冲洗、扫描</text>
+      <rect x="420" y="25" width="205" height="82" rx="10" fill="#342d2c" stroke="#cb8266" stroke-width="2"/>
+      <text x="522" y="59" fill="#f2ecdf" text-anchor="middle" font-size="17">数字调色素材</text><text x="522" y="84" fill="#c6a99e" text-anchor="middle" font-size="14">记录至摄影负片</text>
+      <path d="M638 66h75" stroke="#79828b" stroke-width="3"/><path d="m706 59 10 7-10 7" fill="none" stroke="#79828b" stroke-width="3"/>
+      <rect x="728" y="25" width="205" height="82" rx="10" fill="#34302a" stroke="#d1b575" stroke-width="2"/>
+      <text x="830" y="59" fill="#f2ecdf" text-anchor="middle" font-size="17">实验室处理</text><text x="830" y="84" fill="#d2c49f" text-anchor="middle" font-size="14">再扫描回数字</text>
+      <text x="968" y="55" fill="#95cfc6" font-size="15">保留真实过片</text><text x="968" y="82" fill="#aeb4ba" font-size="14">成本、周期与流程依赖</text>
+    </g>
+  </g>
+  <text x="70" y="669" fill="#89919a" font-family="Arial, sans-serif" font-size="15">匹配测试据 FilmLight / Kodak 实例；模型边界据电影胶片数字化与 RGB 光谱成像研究；过片流程据 FotoKem 说明。</text>
+</svg>
